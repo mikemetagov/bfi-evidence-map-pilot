@@ -18,7 +18,7 @@ Outputs O1 to O19 from the pilot design report, grouped by the same 13 sections 
 | O12 | Final coded dataset | G4 | [09_Final_Dataset](09_Final_Dataset/index.md) | v1.0 published (G4) | 2026-10-19 | [Open](../outputs/09_Final_Dataset/O12_data_dictionary_v1.0.md) |
 | O13 | Claims register | G4 | [09_Final_Dataset](09_Final_Dataset/index.md) | v1.0 published (G4); all 167 rows decided | 2026-10-19 | [Open](../outputs/09_Final_Dataset/O13_claims_register_note_v1.1.md) |
 | O14 | Status tracing table | G4 | [09_Final_Dataset](09_Final_Dataset/index.md) | v1.0 published (G4); Michael's review closed | 2026-10-19 | [Open](../outputs/09_Final_Dataset/O14_status_tracing_note_v1.0.md) |
-| O15 | Visual pack | G4 | [10_Analysis_and_Visuals](10_Analysis_and_Visuals/index.md) | V1–V3 and V5 published (G4) | 2026-10-19 | [Open](../visuals/index.md) |
+| O15 | Visual pack | G4 | [10_Analysis_and_Visuals](10_Analysis_and_Visuals/index.md) | V1–V3 and V5 published (G4); plain-language v1.1 images, 19 Oct | 2026-10-19 | [Open](../visuals/index.md) |
 | O16 | Pilot findings memo | G5 | [11_Reports](11_Reports/index.md) | Not started; method lessons log published | 2026-10-19 | [Open](../outputs/11_Reports/O16_method_lessons_log.md) |
 | O17 | Methods note | G5 | [11_Reports](11_Reports/index.md) | Not started | – | Not yet added |
 | O18 | Deviations and gate log | Ongoing | [00_Admin_and_Approvals](00_Admin_and_Approvals/index.md) | Ongoing; Gate 4 passed | 2026-10-19 | [Open](../gates/index.md) |

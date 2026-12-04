@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 – Funder-friendly home page
+- New "What the pilot found" section on the [home page](index.md) with four headline results and the evidence matrix chart.
+- New "How the evidence was checked", "Work with us" and "Downloads" sections, plus clearer buttons, a version line and a citation.
+- Site name changed to Impact Navigator Toolkit, with a new site description for link previews. No page addresses changed.
+- Added `CITATION.cff` and a funder pointer at the top of the README.
+
 ## 2026-10-19 – EPPI-Mapper map published
 - The [EPPI-Mapper version](map/eppi.md) of the map is now live, built from the published pilot data (113 records, 30 cases). It uses the same plain evidence names and colours as the evidence spectrum; the codes L1 to L5 stay in the data descriptions.
 - `scripts/build_eppi_map.py` and the saved setup in `map-config/` rebuild the page on every update, so it stays in step with the interactive map.

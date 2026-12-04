@@ -1,5 +1,7 @@
 # Blockchain for Impact Funding Evidence Map – Pilot (public protocol)
 
+> **Funders and partners: start at the [Impact Navigator Toolkit site](https://mikemetagov.github.io/bfi-evidence-map-pilot/).** It has the pilot findings, the [interactive evidence map](https://mikemetagov.github.io/bfi-evidence-map-pilot/map/), the [two-pager (PDF)](https://mikemetagov.github.io/bfi-evidence-map-pilot/2pager.pdf), an introductory video and contact details. This repository holds the files behind it.
+
 This public repository holds the GSR-approved pilot protocol for the Blockchain for Impact Funding Evidence Map, led by Michael Cooper (Research Director, Metagov) for the GSR Foundation. It also holds the pilot outputs that GSR approved for public release, published at Gate 4 on 19 October 2026: the sample, collection logs, codebook, agreement reports, final coded dataset, claims register, status tracing, visuals, lessons log and the Gate 4 note.
 
 GSR approved the pilot design (v0.1) at Gate 0.

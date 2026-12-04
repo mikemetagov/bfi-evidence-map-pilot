@@ -181,3 +181,16 @@
 .md-typeset .lp-foundation { background: var(--lp-cream); color: #1C1C1C; }
 .md-typeset .lp-pilot { border-top: 1px solid var(--lp-line); padding-top: 1.4rem; }
 @media (max-width: 30rem) { .md-typeset .lp-phases { grid-template-columns: repeat(2, 1fr); } }
+
+/* Funder-facing additions (December 2026) */
+.md-typeset .lp-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 0; }
+.md-typeset .lp-btn-alt { background: #fff; color: var(--lp-ink) !important; border: 2px solid var(--lp-ink); padding: calc(.65rem - 2px) calc(1.4rem - 2px); }
+.md-typeset .lp-btn-alt:hover { background: var(--lp-ink); color: #fff !important; }
+.md-typeset .lp-version { margin: .8rem 0 0; font-size: .7rem; color: #4D4D4D; }
+.md-typeset .lp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .7rem; margin: .8rem 0 1rem; }
+.md-typeset .lp-stats > div { background: var(--lp-cream); color: #1C1C1C; border-radius: 10px; padding: .8rem .9rem; display: flex; flex-direction: column; gap: .2rem; }
+.md-typeset .lp-stats strong { font-size: 1.35rem; line-height: 1.1; color: var(--lp-ink); }
+.md-typeset .lp-stats span { font-size: .76rem; line-height: 1.35; }
+.md-typeset .lp-figure { margin: 0; }
+.md-typeset .lp-figure img { width: 100%; height: auto; border: 1px solid var(--lp-line); border-radius: 8px; }
+.md-typeset .lp-figure figcaption { font-size: .74rem; text-align: left; margin-top: .4rem; }

@@ -1,6 +1,6 @@
 [project]
-site_name = "Blockchain for Impact Funding Evidence Map"
-site_description = "GSR-approved pilot protocol, project file structure and evidence map (published after approval)."
+site_name = "Impact Navigator Toolkit"
+site_description = "The Impact Navigator Toolkit helps funders use evidence at every stage of blockchain-for-good funding. Explore the pilot Evidence Map of 30 cases and 113 evidence records, the methods and the open data."
 copyright = "Metagov for the GSR Foundation · Content CC BY 4.0 · Code MIT"
 extra_css = ["assets/css/site.css"]
 extra_javascript = ["assets/js/evidence-map.js", "assets/js/ask-the-map.js"]

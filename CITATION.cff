@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this pilot, its data or its methods, please cite it as below."
+title: "Impact Navigator Toolkit: Blockchain for Impact Funding Evidence Map, pilot v1.0"
+type: dataset
+version: "1.0"
+date-released: 2026-10-19
+authors:
+  - family-names: Cooper
+    given-names: Michael
+    affiliation: Metagov
+url: "https://mikemetagov.github.io/bfi-evidence-map-pilot/"
+repository-code: "https://github.com/mikemetagov/bfi-evidence-map-pilot"
+license: CC-BY-4.0
+keywords:
+  - evidence gap map
+  - blockchain for good
+  - impact evaluation
+  - impact investing
+  - decision support
