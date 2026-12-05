@@ -19,6 +19,10 @@
 - "Ask the map" is now also on the [map page](map/index.md#ask-the-map), below the interactive map.
 - Removed the statement that partners will fact-check their own cases during full-study preparation. Partner review is now covered in the partner memos.
 
+## 2026-12-05 – "Ask the map": your own model and evidence pack
+- [Ask the map](assistant/index.md) keeps code-only answers as the default and adds two options. Optional AI mode: visitors can use their own OpenAI, Anthropic or OpenRouter key so a model writes gap, case, scenario and method answers from the retrieved records; the request goes straight from the browser to the provider, the key is held in page memory only, and every model answer passes the same code checks or is replaced by the code-built answer. Evidence pack: a zip of the public map data, cited passages, codebook, rules and a ready-to-paste instruction for any AI assistant.
+- The assistant's system prompt (v0.2) and answer schema are now published under the MIT licence, because AI mode sends them from the browser.
+
 ## 2026-10-19 – "Ask the map" launched (code-only)
 - New page [Ask the map](assistant/index.md): answers questions about the 30 pilot cases with cited sources. The tested answering code runs in the browser; no AI model and no server are used, and questions are not logged. It passed the frozen 35-question test set in code-only mode (35 of 35), and the browser answers match the tested code exactly.
 
