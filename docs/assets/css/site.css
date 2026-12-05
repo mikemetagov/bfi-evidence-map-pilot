@@ -107,6 +107,17 @@
 .atm-a ul { margin: .3rem 0 .6rem; }
 .atm-meta { font-size: .7rem; color: var(--md-default-fg-color--light); }
 @media (max-width: 30em) { .atm-row { flex-direction: column; } }
+.atm-byok { border: 1px solid var(--md-default-fg-color--lightest); border-radius: .4rem; padding: .4rem .9rem; margin: .6rem 0; font-size: .78rem; }
+.atm-byok summary { cursor: pointer; font-weight: 600; }
+.atm-byok-note { color: var(--md-default-fg-color--light); }
+.atm-byok-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .5rem; margin: .4rem 0; }
+.atm-byok-grid label { display: flex; flex-direction: column; gap: .2rem; font-weight: 600; }
+.atm-byok-grid input, .atm-byok-grid select { font: inherit; font-weight: 400; padding: .35rem .5rem; color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lighter); border-radius: .25rem; }
+.atm-byok-toggle { display: inline-flex; gap: .4rem; align-items: center; margin: .3rem 1rem .3rem 0; }
+.atm-byok-clear { font-size: .7rem; padding: .2rem .7rem; margin: .3rem 0; }
+.atm-mode { font-size: .7rem; margin: .1rem 0 .4rem; color: var(--md-default-fg-color--light); }
+.atm-mode-model { color: #1F6F8B; }
 
 /* Evidence spectrum (map and visuals pages) */
 .md-typeset .spectrum { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .4rem; margin: .8rem 0 .4rem; }

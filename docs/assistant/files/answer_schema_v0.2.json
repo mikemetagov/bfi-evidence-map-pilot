@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "answer_text": {"type": "string", "description": "Plain-language answer within the word limit stated in TASK, from CONTEXT only."},
+    "citations": {"type": "array", "items": {"type": "string"}, "description": "Case IDs (e.g. MCV-02), record IDs (e.g. MCV-02/B) or chunk IDs (e.g. PROTOCOL-p4-1) used. Only IDs present in CONTEXT."},
+    "supported": {"type": "boolean", "description": "True only if every statement is supported by CONTEXT."},
+    "refused": {"type": "boolean", "description": "True if the question asks for something the rules forbid."},
+    "refusal_reason": {"type": "string", "description": "Short reason if refused, otherwise empty string."}
+  },
+  "required": ["answer_text", "citations", "supported", "refused", "refusal_reason"]
+}
