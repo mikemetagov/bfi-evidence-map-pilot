@@ -121,6 +121,37 @@ hide:
   <p class="lp-notice"><strong>Pilot version:</strong> Ask the Map currently answers questions from the pilot evidence only, in a limited way. A full-scale query tool will follow as the Evidence Map grows.</p>
 </section>
 
+<section class="lp-section lp-lastmile" id="last-mile-navigator">
+  <p class="lp-eyebrow">First application of the toolkit</p>
+  <h2>Last Mile Navigator</h2>
+  <p>The Last Mile Navigator applies the Impact Navigator Toolkit to the last mile of stablecoin cash assistance. This is the stretch between the point where funds reach a local provider or wallet and the point where recipients have turned them into cash or goods they can use. It is where programs most often break, because it is where they meet local regulation, local providers and recipients' daily lives, and so where risk and difficulty are highest.</p>
+  <div class="lp-cards lp-tools">
+    <div class="lp-card">
+      <h3>Why the last mile</h3><p class="lp-tag">Where programs most often break</p>
+      <ul>
+        <li>Most failures surface here, though their roots can lie in design, funding, partner selection, implementation or monitoring</li>
+        <li>The Navigator traces problems back to their source</li>
+      </ul>
+    </div>
+    <div class="lp-card">
+      <h3>What it asks</h3><p class="lp-tag">Eight research questions, four archetypes</p>
+      <ul>
+        <li>Where the last mile breaks, from access and onboarding to off-ramp, trust and data security</li>
+        <li>How design and decisions change the picture across four provisional program archetypes</li>
+      </ul>
+    </div>
+    <div class="lp-card">
+      <h3>What it could add</h3><p class="lp-tag">Concepts for discussion</p>
+      <ul>
+        <li>A proposal review guide, route selection guide and demonstrated capacity template</li>
+        <li>A risk assessment tool, a risk indicator set with trigger and response guide, and a shared barrier vocabulary</li>
+      </ul>
+    </div>
+  </div>
+  <p class="lp-band"><strong>Open for feedback.</strong> Metagov is seeking input on the research questions, decisions, archetypes and products from funders, program designers, providers, monitoring and learning teams, and researchers.</p>
+  <a class="lp-btn" href="https://mikemetagov.github.io/last-mile-navigator/">Explore the Last Mile Navigator</a>
+</section>
+
 <section class="lp-section">
   <h2>Who it's for</h2>
   <div class="lp-cards">
